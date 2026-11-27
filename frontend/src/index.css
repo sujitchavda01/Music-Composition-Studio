@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --studio-bg: #141418;
+    --studio-surface: #1a1a20;
+    --studio-card: #212128;
+    --studio-border: #2d2d38;
+    --studio-border-hover: #3e3e4e;
+    --studio-text: #e2e8f0;
+    --studio-muted: #94a3b8;
+    --studio-accent-purple: #a855f7;
+    --studio-accent-pink: #ec4899;
+    --studio-accent-cyan: #22d3ee;
+    --studio-accent-amber: #fbbf24;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #121216;
+    color: #e2e8f0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    user-select: none;
+  }
+
+  /* DAW custom scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #141418;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2a2a36;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3e3e50;
+  }
+}
+
+.font-mono-daw {
+  font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+}
+
+/* Subtle glow animations */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(236, 72, 153, 0.4), inset 0 0 10px rgba(168, 85, 247, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(236, 72, 153, 0.7), inset 0 0 15px rgba(168, 85, 247, 0.5);
+  }
+}
+
+.recording-pulse {
+  animation: pulse-glow 1.8s infinite ease-in-out;
+}

@@ -1,0 +1,26 @@
+{
+  "name": "surli",
+  "version": "1.0.0",
+  "description": "Surli - AI Music Composition Studio",
+  "private": true,
+  "scripts": {
+    "start": "python run.py",
+    "dev": "python run.py",
+    "dev:backend": "python run.py --backend",
+    "dev:frontend": "python run.py --frontend",
+    "build": "npm --prefix frontend run build",
+    "prod": "python run.py --prod",
+    "open": "python run.py --open",
+    "test": "python -m pytest backend/tests"
+  },
+  "keywords": [
+    "music",
+    "composition",
+    "fastapi",
+    "react",
+    "tonejs",
+    "midi"
+  ],
+  "author": "",
+  "license": "ISC"
+}
