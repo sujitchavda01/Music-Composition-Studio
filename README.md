@@ -588,5 +588,4 @@ If you use Surli in academic research, music technology education, or commercial
 
 *Built with passion for the intersection of artificial intelligence, timeless music theory, and expressive sound design.* 🎵
 
-#   M u s i c - C o m p o s i t i o n - S t u d i o  
- 
+#
